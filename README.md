@@ -3,8 +3,7 @@
 <h2 align="center">I'm Martin, a 19-year-old tech enthusiast from Poing, Germany!</h2>
 
 ### 🌟 About Me
-
-~~I'm currently a student at the **vocational high school (Fachoberschule)** in Erding, where I'm diving into my passion for **programming** and exploring new challenges.~~ When I'm not coding, you can find me:
+When I'm not coding, you can find me:
 
 - 🪗 Playing the accordion with heart and soul
 - 🏃‍♂️ Competing in track and field (athletics)
@@ -14,8 +13,6 @@
 
 🔒 **msg** - A personal project focused on **encrypting text messages** to keep communication secure. It's not open source, but it's **free to use**!  
 Info: I'm currently updating the backend; it'll be back online soon (2026-07-27) :)
-~~Check out the repository here: [github.com/cracky22/msg_encrypt](https://github.com/cracky22/msg_encrypt)
-Check out the webmsg version here (mobile only): [github.com/cracky22/webmsg](https://github.com/cracky22/webmsg)~~ 
 
 🌐 **wdx** - A source-management tool with web-extension integration for Chrome
 Check out the repository here: [github.com/cracky22/wdx](https://github.com/cracky22/wdx)
